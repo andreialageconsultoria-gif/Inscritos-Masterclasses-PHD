@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Garanta sua vaga · Aula gratuita para médicos · PhD Mentory</title>
+<meta name="description" content="Aula gratuita e ao vivo para médicos com a Dra. Emanuelle Jamille e o Dr. Rodrigo Normanha. Terça, 22/12, às 19h30.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F6F1EA">
+<link rel="icon" type="image/svg+xml" href="https://phdmentory.com.br/assets/favicon.svg?v=2">
+<meta property="og:title" content="Emagrecimento no consultório: o que muda entre mulheres e homens?">
+<meta property="og:description" content="Aula gratuita e ao vivo para médicos. Terça, 22/12, às 19h30.">
+<meta property="og:image" content="https://phdmentory.com.br/assets/og-masterclass-2212.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F6F1EA;--areia:#ECE4D8;--branco:#FFFDF9;
+  --tinta:#2A0E17;--tinta2:#5A4148;--tinta3:#6E5862;
+  --vinho:#5E1220;--vinho-esc:#3B0D18;--ouro:#C99A52;--ouro-esc:#8A5F2B;
+  --linha:#DCCFBD;--erro:#B3261E;
+  --font-d:'Newsreader',Georgia,serif;
+  --font-b:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:var(--font-b);font-size:1.0625rem;line-height:1.6;color:var(--tinta);-webkit-font-smoothing:antialiased;
+  background:radial-gradient(900px 620px at 92% -8%,rgba(201,154,82,.16),transparent 62%),radial-gradient(700px 500px at -10% 30%,rgba(94,18,32,.05),transparent 60%),var(--papel);min-height:100vh}
+a{color:var(--vinho)}
+:focus-visible{outline:3px solid var(--vinho);outline-offset:3px;border-radius:3px}
+img{display:block;max-width:100%;height:auto}
+.wrap{width:min(100% - 2*clamp(1rem,4vw,2rem),1040px);margin-inline:auto}
+h1,h2{text-wrap:balance}
+
+.topo{padding:calc(.45rem + env(safe-area-inset-top,0px)) 0 .45rem;border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.marca{display:inline-flex;align-items:center;min-height:44px}
+.marca img{height:40px;width:auto}
+.topo .selo{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-esc);font-weight:600}
+
+.abre{padding-block:clamp(1.6rem,5vw,3.5rem) clamp(2rem,5vw,3.5rem)}
+.abre .wrap{display:grid;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+@media (min-width:900px){.abre .wrap{grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font:600 .78rem/1.4 var(--font-b);letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-esc)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--ouro)}
+h1{font:500 clamp(1.9rem,1.2rem + 3vw,3.2rem)/1.08 var(--font-d);margin:.9rem 0 1rem;color:var(--vinho-esc)}
+h1 em{font-style:italic;color:var(--vinho)}
+.sub{color:var(--tinta2);font-size:clamp(1.02rem,1rem + .25vw,1.15rem);max-width:52ch}
+.sub strong{color:var(--tinta);font-weight:600}
+.fatos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin-top:1.4rem;border:1px solid var(--linha);border-radius:10px;overflow:hidden;background:var(--linha);max-width:480px}
+.fatos div{background:var(--branco);padding:.8rem 1rem}
+.fatos b{display:block;font:500 clamp(1.15rem,1.05rem + .4vw,1.35rem)/1.2 var(--font-d);color:var(--vinho);white-space:nowrap}
+.fatos span{font-size:.85rem;color:var(--tinta3)}
+.dupla{margin-top:1.5rem;max-width:520px}
+.dupla img{width:100%;aspect-ratio:480/305;object-fit:cover;border-radius:12px;box-shadow:0 30px 60px -36px rgba(59,13,24,.55),0 0 0 6px var(--branco),0 0 0 7px var(--linha)}
+@media (max-width:899px){.dupla{margin-top:1.2rem}}
+
+.cartao{position:relative;background:var(--branco);border:1px solid var(--linha);border-radius:14px;padding:clamp(1.3rem,4vw,2.1rem);box-shadow:0 40px 80px -45px rgba(59,13,24,.45),0 2px 6px rgba(59,13,24,.05)}
+.cartao::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;border-radius:14px 14px 0 0;background:linear-gradient(90deg,var(--vinho),var(--ouro),var(--vinho))}
+.cartao h2{font:500 clamp(1.6rem,1.3rem + 1.2vw,2rem)/1.15 var(--font-d);color:var(--vinho-esc)}
+.cartao .dica{color:var(--tinta3);font-size:.9375rem;margin-top:.3rem}
+.campo{display:grid;gap:.4rem;margin-top:1.1rem}
+.campo>label{font-weight:600;font-size:.97rem;color:var(--tinta)}
+.campo small{font-weight:400;color:var(--tinta3)}
+input[type=text],input[type=tel],input[type=email],select{width:100%;min-height:52px;padding:.8rem 1rem;border-radius:8px;border:1px solid #CDBDA6;background:#fff;color:var(--tinta);font:500 1rem/1.4 var(--font-b)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5E1220 50%),linear-gradient(135deg,#5E1220 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:2.6rem}
+input::placeholder{color:#968379}
+input:focus,select:focus{outline:none;border-color:var(--vinho);box-shadow:0 0 0 3px rgba(94,18,32,.14)}
+.aviso{display:none;margin-top:.6rem;padding:.75rem .9rem;border-left:2px solid var(--ouro);background:rgba(201,154,82,.12);border-radius:0 8px 8px 0;font-size:.9rem;color:var(--tinta2)}
+.aviso.on{display:block}
+.erro{display:none;margin-top:.1rem;font-size:.85rem;color:var(--erro)}
+.ruim .erro{display:block}
+.ruim input,.ruim select{border-color:var(--erro)!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.btn{width:100%;min-height:56px;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:6px;border:1px solid transparent;font:600 .95rem/1.2 var(--font-b);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;touch-action:manipulation;text-decoration:none;transition:background-color .2s;color:var(--papel);background:var(--vinho);margin-top:1.5rem;box-shadow:0 14px 28px -16px rgba(94,18,32,.8)}
+.btn:hover{background:var(--vinho-esc)}
+.btn[disabled]{opacity:.65;cursor:wait}
+.termos{margin-top:.9rem;font-size:.8125rem;line-height:1.5;color:var(--tinta3);text-align:center}
+.termos a{color:var(--tinta2)}
+.falhou{margin-top:1rem;padding:.9rem 1rem;border:1px solid var(--erro);border-radius:8px;background:rgba(179,38,30,.06);font-size:.95rem}
+.resposta{text-align:center;padding-block:.6rem}
+.resposta .selo{width:64px;height:64px;margin:0 auto 1.1rem;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;color:var(--vinho);background:rgba(201,154,82,.1)}
+.resposta h2{margin-bottom:.4rem}
+.resposta .aula{font:italic 500 1.1rem/1.4 var(--font-d);color:var(--ouro-esc);margin-bottom:1.1rem}
+.resposta p{color:var(--tinta2);max-width:42ch;margin-inline:auto}
+.resposta p+p{margin-top:.7rem}
+.resposta .copia{margin-top:.9rem;font-size:.8125rem;color:var(--tinta3);word-break:break-all}
+.rodape{padding:1.6rem 0 calc(1.6rem + env(safe-area-inset-bottom,0px));font-size:.8125rem;color:var(--tinta3);text-align:center;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:380px){.cartao{padding:1.1rem .9rem}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <span class="marca"><img src="https://phdmentory.com.br/assets/logo-phd-mentory-claro-300.webp" width="300" height="124" alt="PhD Mentory"></span>
+    <span class="selo">Ao vivo · 22/12</span>
+  </div>
+</header>
+
+<main>
+  <section class="abre">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Aula gratuita · só para médicos</p>
+        <h1>Seu paciente travou no emagrecimento? <em>Talvez a conduta seja a mesma para ele e para ela.</em></h1>
+        <p class="sub">Mulheres e homens não emagrecem do mesmo jeito. Na terça, a <strong>Dra. Emanuelle Jamille</strong> e o <strong>Dr. Rodrigo Normanha</strong> mostram, ao vivo, o que muda na prática do consultório.</p>
+        <div class="fatos">
+          <div><b>Terça, 22/12</b><span>data da aula</span></div>
+          <div><b>19h30</b><span>horário de Brasília</span></div>
+        </div>
+        <figure class="dupla">
+          <img src="data:image/webp;base64,UklGRoIeAABXRUJQVlA4WAoAAAAgAAAA3wEAMAEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgglBwAABDDAJ0BKuABMQE+wVyoTyelKKaj8rsZEBgJZ27CWWFrEujbF22u8X9k4w+Of3jxN1L08r/7+dv92JCb5MMlua4N8yOLtgYsmEiY695bGPX5dDIOsTtPFvi3xvgMiW6XYi8uyY9y7W3jylzoo8cM+unPSavOW0rXxRCqm7YbT4M5mjSrDgKLxNEl12cSvTgjbSufqeZ1TBPk6PgtnXZbBY1DgSV+qt7x2sYeN0BIcgNlp9vG6vHnfP9akolds8M2BsVfivkLFPHASHc+/uR4zw9+XEdHi5uqWMW+25eHfXtD3N3MlreNcE4d/FEmWyxtj4QnyKQdo2gn8msamWIiIrvn+curZE+rtiV/ihIjxXAyoEKj71znCCDR5Pym3fGeiXqUA4FOhbIBdWwQoAIavAblPwXytv7DIwoeBxGcsO6XbTbnfVLPqrhnooBW1chrl1aGZz/Ivv4ybJH4bphj79C/yRyo/llgOeGosv9shMqeJ+zx1WFaXs4pBa+vkf0aVe6kIUNzdSy6+j6/ymfF/z7wg5/gpX44k+/Cd9/r6zGvbR6eAuUrFjQquRNVxMaUl3E3/778nukNwvRG2Gsh0G1Gr6BAM1DCxDQNLHoiJuH5gJ+i14ZNenTVu8hY7Gi/L4KBGvDCxm8KfZu5AzHtkQOtxeIh65Uhf+JFiGpb34jOFV2fES1JSwK2db0QiU9j/ejDMsgStD6aqKP9tB+9dCUGzjoi6XRfmfWMxHC4cTL+XY0k2vsLsDmjmOIkqCZOj/Lk2VPCDUQPeRvOHyPLwhE+QSC10nVUjtvUsAgJpUkyi7rxBxoo4kMzM7HpkIWrZnkIxn4805gyIVdqZFvWwgGVtTZ3W09bkYmvFMx1tCjsehrB0wZLPtyI/P9pF/+bycaTb3HxbjILKEwe5cmVC0ZjwZl/umfhetH4KSSlPHk/ohwrrUNztre1h0hORjBik1cu9JUprX+1twz2pLEKHw1Dl/U46SGdwUESzpyLA1VGI4PlDAXEf//MX+K5wPd4Ze8WZ6zCAo1pbJjp1zwPWxymm8Tod3ZNylbUGKQJcdWbOZ+00NKxXIXuMoMPGPUvpGWMbMMfFvEUtSOsFH96MBXvIoAXb+B54Wy5xXNaZWFEIVgrMFZrEttGHLXevU+9xHSOWxw5VEwmjbv+VhiSvAbwn/D67EuSmiW6bIOuhRut0w65hsMOIe1tdq72S/4nU6YcMIMzowWM95vbw7cQebgE10E2uIVQe2XNa+0y18BOXjGd0wgtf56Rqvc4cH+wgXeN6mamBcb44byD5iKmNVK/6pExSLSCPlxeexqLmFCXfHZ0SLY6qKmqT5/0sLIzQ6H92t6NCS6rrgrRxg0ahRssDq9uN2PKfPvugdfppJW0oMnC2ZNbCGlBwU5s1BKew98ifbhqQ/EmJnU9kz6s9sH2lfYHecMNwWYlsqWKfcLRqmDBOYneMxYhcdS9qE44UOaLCVSIVv48gqfvuW9XU/kmujyCSf4BSb07DjdM6gNqlL2gUAMUPjIfiXG67r9XwNNMzpN28JYSuKA4g86XpEMu+O7QBlBgwLqDd9fIg/Xaly21311zW0LPnMMfDtkKhhgOeZdzhGar5kZpsRD1uIIlaVIZSZ/UKBTAk2sdOkd3SD3vmL7+clbfIvpnJUhNsSXEx3qj9hgRQDx9U3dCxD55JecqchhOfrxatYF/bdalGjITX2Z94Syy0rEqXvikysGoRSYd8d3/XI22ZJtAsAj5MJ7Zvigck7eBeRarqvje7G3E1REptLaT3dmZam7zrgxejoZuwrAitPPeY07htVmNCxtdWYWw2SCrrp/zfq8iUsf1WZbBTJiF37xUTOkRwhYnVtEYHKbrtkMCUjdyGeyriGmFdJHrrq/SzkCf3aB3+qRakWghIVDKARlNFEP9cMOIZB74suApKCxSxmgjUdNGnEww2OUcEQ5q8fYRygQqbJ5u6oMGKnN1HqNfUI64Qj1TDM5Ee8S3lbnP3NAGxlRiYpA/ZkuzXFUcAi+tkmo5wdCAtMZ5jl72SM2AUxCs46f/4gpMELytVfODjhGyNwhP7IQ2o36znG8HmcInKLOOAAD+7W2zMM0E8e45HqMJQ/wZfx3UqEDs5GXWbe4Xt1GbuoIgqBiKEGFf6f2lwhY9rnEwT7dY1A3f0B31qMjtBCRhuoLsY5NpcnzT/DZKkkUWqsw2BHEyIj957v7cDbp417UeztRUtTxcYrV3NoKeAAEQyiGYwZnXplR2eXr6l+j1N9n3lKZZbfwKbQ9DPFhKGpJaft3Av+weEjcXwN1jWFAOfcH7H6pC2ec8sZ60HSO2/qbCF+Cx8sp0y7vP3K3g+Vxkc1zbvu3cGb2ZSvFxoVK4svi5ekQ2D1kSV4GgCGiKgmiAA89e8x87++Al1XSG35yv9Hs2Uy8+CWmYtrri7sfHw+jDmVP8ARZ9jXu/f5IgE59vOOEgeO1NpLIWS8drlGnDJ2fyqpsnbti7DCeuWeUrOMT+qVYkzIbCpuhr21CvsS/A1IKAWNwrf5qnQrg+7OIhC0YRVWyQC8/VoukSiCsxEHGoMYq6P90zNSFsFsmqLtTYbuSA41mY7RBCS0FeDEsECHUjBuKha5UxGAc9Fz/UotDEoZFxh3bkQphZ0oWmdzWmwFEhwZIs/netzf1TT1a8KA+RVI9J5UAABL6oQBOvb1OIXbdqDeBI8GJ/THgpbkQCAarFdIAk1fzkZ5dPqt7+LnQtml0uKBb2+CwwWOxHknMIWcvPhmuiQbBaElBUpuiQFeCtGQ80Yr3MpSwLAqCm1BH6daMx9EVjFCE8bajOd36Bd/lq7+vuycQymnRfkuRzc6rlu4g8rA3kTUSyeB8QesaYldSoU53WVj0WtrQ6Asfx2PilHyeFr4lR5/q47DX+fqgC9wDaI9iyQngDpENzhG7gaNSPQ/1cVH2hG1LTLFr2DifIDXz094wz99R7gf+vgF0W3d4jTKWpcB5jyjEifd0GvhqpeQT0YPQMSo7A5zssxGpEtiwZztVNvRpH8C8c/J0jpLJo+WbYv7yYcRcXOLmRYGi+MvIZSUUZq7p4ibpFBXnAlsQdcrXae8Zmrls3kwdWrJQAxBlMwcozPpSSPGiIkbSofLJxYN/PfbkMO4vDiXGQ9WSMkbXM3MBWDGRcKUbEkzu+fA1V3A8+CD5dRFlFwcyw9TzYvn4CQhS/mEY1FlznFL9vduQo56HBpVlA2zH5ee4FVBYavHtAsPXOrNXaj3sbLpZWeHAay2t5qbvay5qFd/nkimgpJhDoKHp/c4enNvAPQ2XFHnYWDWiNdct0FjJqxo9/yrPqaa3ECdLQTArtzw0CB4jiTMApa2+MCFuFhbhIJiNK3lek4UOijqhEs7RiyilCJq301b3HbVe3eyZR/1zsBuN2+rDRnXob3fKmSWslOkOAnzr53KXa4NKgcg6+vl9fCucFQNdPlG3hojcTZ6LXuuXNtVsooSPXewB8zPK8XIA0KoeruaMHY2bHhRjLU3WHnT9n3e3a0ZwlGiypcG9KPN8ROJz6bdJl374a3vnBLkFt5SjYxi1EpmrHW97oudPVu1A38s2ybtEPtwV/jDXMMBMDlpwHCB6QP0tXf+glJfpvmpAOSp7/dH9cGZlp6gysLXFxC2KF0AdHC3U2apwbft+19rZimdpS3HHf4uZByxdPSfRjsi72X8Ubsu4idi55vRdnJoxzR1pSTOaJCoQyEEMSVd4vww+WWgsBTw//sImMNwBnGoAAJFslUvuoTD1aLf9yeV/enaA5txnqaHEEChJO2tAgZ7pdkPegAGXphYiHNuugq0+9tiL4PKp35sGrzqNgRfGH/FYppnYOyMWZmBOZraEkmbsUonFO5LO1VgXDVEn4q2/pq+wAiWV3R4r3GRJB4Qtp6k/pPmtE1KX7TiHA2eExy8rMUv4rtEYeWX6CESZMX8zlaFtVBSedpFwQ6wj6Nu+8q3FqCE/u8Wx3T1xxnrHPCgG0TBNedHYk9HHwE+EVMKRgDQiwRJGka3myrNja3wiLyhTH519osjVMlD7qcB7mqYCrWZ3aQUM/5JTbmNjYD8Bz6CCrbzW1GF8Jhe6So7OUBYgZxydwKuffXhuH1+uYbN8FTNEcy2gUvEqd5ePi+nFenFGjBcwW67I4qUOUuaNbtd7YPtZ4d4lI0Nqb8ETgY3SNtWKTSli0dPf0P15iPoex6sJX4Mdjm+jHG1/kzwPVjR+UkUya5zDYENOW8QOVmsQV3sicXI2G/vpgLa6ZyWhMT+xjUuhsQydJolKuFSZt/t4C4EKzUDzXXPae1tS5DzbFvMHLDcE4goHluKBotqOzxy85sWTTSQvzylFvS+rvJfyFhWeF19eHlx+sjc+4z6cq1cXGyV4poD7bhU507SB3wXG/rb1wM3+R96WFXADwbBCI11OLdudthmqYcwL5JxfE+rGDJCb29MBKgjosuvOGYZR91OKWr3KaNNqKyF25qddFyZ2eqIpdejxdHiCTSfED5s90YzIbZHlmTrkg0qmubvn75km+YWxCbKPOk1/jkAPoSd0vEuCt21/W/E3pVJMaeESpicX+r3b6i+QMUaIttBFkyg04f5nJsS3Wq+Il727iQ6/7/o/Y8DLbL3VIAUwOsgDZpvfAdN8rQgMnp7bzY8yvESjbF7cJnnVSq9nvtTmbRskHsACetVAarCyCZHsdRoDmFYn6OjKQBCCoaObEwTQ7z9xPVI4z5jOMYehJBsLmOb+cAYNJoZsVmOfA4w8nhMfuZ4YSzTkvpAh58vbw8mhJ7BkyIW1MzHgN6moI/3oZmaLT2jHdiU7YDhA4xy5V+W5K4OQFTWBRniWvsjeCb/zyVUDkf9bW1jGwsdo8PjjnajCGlT8w83Kxzylpk5SciDcIIrMQvBZaAawMArAf9GJ7VWADW6yT+VfTTvnUnZXCCweDhqm5GckEkjvzKupSqE3phTEs4l6yUeRivpNMzwwYETeUniq6pWWKImexov1lEvrrkMuwYx+B2s4qdbyL+rqHHQq1a/rKNJ4/cAIFLxkJFVnS61BqjlwihAs3qOwDhwQHd4x7v8duDfTTAJmjnW/g1jJlpJDz7WoBn+JD99x7tQ6R82xLlukiHPjTtt3RsfcwYgn46dwVOex/HSSksZowcIf5ZhwfKGkRcPeKrhQO4jW8uYEgZMw0lhPkjtcCGxv7NADZzFYa8j2FM/b5egXkWLzQI4ub31aOt9pKwms2xcYPcilyvrXQF8+nYRD0KQE/6tUJ3C7JtX6hN7nEX3wx0grtCnBF52sYbuYYzbjv8vPF/cU9YzPCjFjtlYmi8xwZMnKgG3DlW/dE0di6kTLpJxqMJCghPmclOFRtowD4skLcHBgcP7mkSXKhMTO1s5qNZbKuBB0yMW20Lc8EeBUYKlxLWlumhrOikzoxFKtObyccEP8nNbV/qv2v5jTJqtrwLvXNSFO3ePgLHKsXa5gWrdZtmh4tpNfYJtGsaMXIDSMwR6CmQAaIVIj6uqURT0yUYC41geddLE2DvNo6qO+Fr1YNppv8FFJMM0RHtmOGTkomAMZVlBtOET/Vvre7kauEZUV6m87JpbNmJ2HlSGgK7o/eVt9spsTGMtJCnqnxetHoFTKPZRK3gGYDD4m7WhE6TEBDy0SyXUlRoSBSPZnzhN+snVZUe0lCr/tv/jiscEvJWScfQxLgN6Bjg2aQzcg/rH7CJIWwXw/p4mk50FiVykGahltSsD/fSxmmNFaGjoaNvS7ZZGlmD01OMaE1qjLt2D7YGFTGeLF7xMfTlttOBYOUJnvhEq8pThAablChIBJ7VrzT/amIeTrZFJh0ZpHRFic9DSbwuluhHQH6nVyaJE7Zc2HdhU6ogDSqp/jGI43Gqg+26Emw3Tt5vDABMIAPZMqlH8fp1VZESHxwPJUIEPbBDTdJT4MuLvbJSZ+/ynY1QNs9WHRJy+T4fIf0EM0hWehi81GbtabDMWfApoOsojoZk/v7ZjvMEHFNpUSiXfHmFdmeovAQOQPzgl6dh5J/GXgcMJkVek+crvD+3v3ehATf1TzZFh4ciqNZ8hWio4/vlgCFUJxHwY7gaJaOUQMOEB0+8BtILoOSEB7YBeioNv/DnuHgo4uTjeY8qMIPKVnLNYXwxKJugp2zgjHm6xFUYe+RfCiDFjIroV4RVHV5zJ29MfVVdMfKesNoMrNeMUxkNM6+91eH5Yl4OdT5Mo4OEnosHfuj03Odk0qp22xkjvDdPDZ23YlTprCQtErWWXcfEBApDVy9Abs5nQDESJuYDh7q3ViOnYX50CnllWzEWDuVg+Qmlg7RGzvQa14HaZcA67saDtzS+cdVCpq+bjQ0aUzAxMb7/xSyjqlC0+KohuHRv1+/IEnHE5MoyR4i8JzlAsQ8P0i+kqL+BO8kKY8fOlAOpnaZHAtsrdvQobv39mVg/ZPu2SMeAkapgu0SJ+n7c8C67fjOUASXEipZMqq4sgPZ+puqpdsgVKfIcYdC3+N+QS0CvwiwEcfcaAwkyerdvJFac57Rkq+ihZQDMBOFcKH38SuglWkYtV2cmEqEuHeK6cSbrzKzUFucJJKeFjEbF/Hq0dz/RQYcYLD66fqrN1PN3nRvI9kjAne16bceXBFo/pN5PvA9xUJzdOmK4R6/y/DReM6ept12sgyTlZFSMhRdXaNq8mtSiHKIuCvMaMfH8/p4ZpFORAFW+aaGLogTrMz8bSmfEFJZtE4F7osHsuTxLaN8aOac0g5QbjGZBagaABMLEefslTAY2PC8RLxJzpN3t/H5oWDuTemSiUgww2EOg9sgFqFpxL+n/zdVWqjCS6RlUh2BIfbT6k7S2WkCgA2+W8diJzY0C648r5veubRlN0cKdoYG9l4O1cLCRVmq7M1VMbULONAbUTtorZVy7Iu71nx2Nip5irRmVJAfkrkvSncatwpZtz25XZzkCzzGFWffSKcQxWO7f91MZU8BBB2xQd6qb+URaOdAUkc+2j+TJPtB2DkTWhp3DNHaxSaxC3LJz77ulOMM6AaOV1w0mjetyU+jSXNwXNa23PLvPh+y0Fg7TsyTfsxK8zTAszwlclEIXVxIzLbU65OWD66/Ys1eZPc4MMlg8qb2OIlBhNQbuVw+SNKtt9ci3NEiNrkteJ4a41hWp0IoWUIp44Re+18/VLjBXYygC5Euajcu3X8QStaWE0922UjAUDd7upml+W6yQrqjKSIX+J6GoHcas8APtko4XfmPg01BdTsMYKRCoehC2wGr+NYxn6TDWyRfoHpA2ZneV1Wx+Dttd0N+7kzGKJp4YOsUMNRqe8CmumxO8z4DNnNZKEQVDEIO/km/BaFR62/B5ZQ4LNxEKl6XxvX6WrWshH8W18UsiCQCVmrDto6ZlSKnRiZiTi0LRRtG/mzwGtQsxY4gOWYoZVc86RaplcSQ7+NK6hMaqc1tPZACEBI2BLWW5Anzw1FJztduAzxlLZlRfqIO+BsLs9znCAg7uOOkY/DApqM7P6MJoIWAMa0Ns6L5I5L52B+cHXqWxM28eGDGtAHAcJ4MWHwdTMBMKjdbxaX0POs9+3N2Iu3Auofdpry3sctVvtRo4POAYfYUgWOsQ40D+5cGHpZC4MLibiQAoCUxX5Qrtv37whQs9QeoFC78pgGToZAZ/FWn7K89z4k/z1Z8o8LjQIieYhEGIJg4aIGLaM4Hw+y9F98fZx5344texMWWWFSiLEOvkHWguGu1hRGLLKa1dhvLZ2NaSo4zyiH1u9MBL25x1TnGvuCPGe4ZjpZCmdi82r9WNPoTzpZAYIzvqFahiyeusCBt9+MJ7dQzDYzBk5Uiaax4wpjx9nzuWaXJP8fKgGInVwP4zis74k62YH/ZaXIRYCPSSJhJqMLSULH7vEaGELE5orV/XWBn7Ru3/NKSeorM4v7x/aaOt6DppY+WG2EdBgE1iXs7E8DfaARjGA7H34AwXfcsQP07wpaMMBXwiv6mdsmT0l1BRjudP5hdV3U/wTnOInamig05GIQthRfNFcI3VaFQ0I6/04w7UFZJyCjsyIuDqy/vH5TPFM+D3N4kJbZ/0Xsuz+rkBrIeSYdJEJRKjb3lttkvmPXF7IM/k3pJuDigQS9pESQVGmFeDdGwmBJp6yyv5XR/Cbewkf/pT+DB9UlPMQbshJsx8wVIlEfk88qxNdl78Isbkdbt4dP45/8u2WUDtx/ecC4PUZT4Hu1mLu9n6c9P49DE4Cw19MOFA5fU2GFug/EZWyzFE5+CZEpNre8XpuJyJD+c7TLH2TGcE+vHgCltMInAbYf5aAJuSXf3Iy4vfnEn8ZTJ28HlkMxMPS2D7sSewFWH3XLG5sbh/QR/0nltobjpTyheU4ol2/iw5y70/KaIQ1qC4W22ewcQOT509vE8YGu20keEwImvXhw4v+5/4Hbvm3yk8p5FMnkf8IUekbl+IsjflRXRGT1gNvoOnl7KqPpxTPVyWPdghGhdl4XRMPWbw8XR4zgUExvSfVt/lf+qQszxkfNNJUnSvklCq5S9v6+qqCcjD5JAIUiPULfivw23AdFupAhoIKV9XsGH+7GGt0f8VWNSXdVSHyFsgYAQTQq9Jp/7s/i/fpOO2Eo9aa+TTqcdudGihXBjc9hamN8vUGUovx3w5XbA0oxQnunfSdXlHhBq4jg7Zp5WOk6CIeCGdFoa+kmeMN7eIDKwkc/KJ3I0NkuwXBrQrAa5vAPNAzzMn9dTbQmnp0Qy9mcyL1KUx9wLQjZX3kmI0w8sDndyZw8qCjRTWNJEh7BXX1oN64BwfiqTviTVeThnRLuSbABi6mCaX/s51kEV//YHOrsu2nuSi4Ri2lquESQ9OXlm0dVCi3kKwVA7YFitK5VlizyjFSYFPydkVsgF6rBixoEOOkTodk0rWM8Twe1VG8xrEA4LTm3hTgfMiRFsNBiSua2/KWiZjKX2c2m+n49tJzfPHrhbx2SrBwVcMAu/J8GN1g6h3OHhR8EIZD0O0xn3JDYH8QL7hdIF01+OClxP9JmTWRRScdP6KP+Tk6kFzaTdrFXwIpq2vCtCeEq5Hf8lOugetfB0XDd8ipYCBpLwJONNl1GPIXK2tOV2bb/ArkcTHb/Zvh76VFOr0YBftrl8tiIiSwdlCw9FNjz9rTNTiTr4DhCdqbMFVA3QMxvR+F5NkLHP5PSlczvx3Lg0uq7kyF5HFx106FPtf9Y/F1C5M0S79SnM11NfW12AT+MwCla3gsNv+eJE4T2mImnTOjYZJR2xACEZ9cQ9Jd6NwfCZ6wSOKByg51cVCxGB3kLjpcNvoQBXbizeBbLmP22lMAoynT/KqmSpDv0JgCLRGDRt9qhA55ao0d5Hr8ilRDI/P2s5yNjURoEIVDU0OwkNc+PYhwLhdChrA7PXZ8zFlk9+RA0f6xwh8gzlrBN9IOKhqZXpuAHYqkDskSvUiHV0aAPl/YFpA0Hr+MsNfikDSAnLNYLMDIKwxHYBZ6b0UHXg2u0sqfkCXgO3PGqMXB27ZdC9/MHkrs5jkElx25wtiqAICudiW+wET18gAU4/EzC+KIGSNTPFqrHxtWqYA016gntcNWt9b/u0gN2+yzEoH14nBpMs41BgzYI0fE7cvX54yLaFmRcu6rgahIs+RSGdtnwwcKRFtWNJOlQCKwARfou+y52byJMkIFx4UILsLbCkX+K7NoW/GUHH0zXj4CJjnny1K+VGxIaaHt9T+0yM1LGXI98qio5MqU0uCviDUMWV/Z+AVdA/Kc3J+/ChREU4/Ai5UAAA" width="480" height="305" alt="Dr. Rodrigo Normanha e Dra. Emanuelle Jamille" decoding="async">
+        </figure>
+      </div>
+
+      <section class="cartao" id="vaga" aria-labelledby="t-form">
+        <form id="form" novalidate>
+          <h2 id="t-form">Garanta sua vaga</h2>
+          <p class="dica">Leva 30 segundos. O link da aula chega pelo Grupo VIP.</p>
+
+          <div class="campo" data-f="nome">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+            <div class="erro">Informe seu nome completo.</div>
+          </div>
+
+          <div class="campo" data-f="telefone">
+            <label for="telefone">WhatsApp <small>(com DDD)</small></label>
+            <input type="tel" id="telefone" name="telefone" inputmode="numeric" autocomplete="tel" placeholder="(31) 99999-9999" required>
+            <div class="erro">Informe um WhatsApp válido com DDD.</div>
+          </div>
+
+          <div class="campo" data-f="email">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="seuemail@exemplo.com" required>
+            <div class="erro">Informe um e-mail válido.</div>
+          </div>
+
+          <div class="campo" data-f="profissao">
+            <label for="profissao">Profissão</label>
+            <select id="profissao" name="profissao" required>
+              <option value="">Selecione</option>
+              <option>Médico(a)</option>
+              <option>Médico(a) residente</option>
+              <option>Estudante de Medicina</option>
+              <option>Dentista</option>
+              <option>Farmacêutico(a)</option>
+              <option>Biomédico(a)</option>
+              <option>Enfermeiro(a)</option>
+              <option>Nutricionista</option>
+              <option>Outra</option>
+            </select>
+            <div class="erro">Selecione sua profissão.</div>
+            <div class="aviso" id="profNote">Esta aula é exclusiva para médicos. Agradecemos muito o seu interesse no trabalho da Dra. Emanuelle Jamille.</div>
+          </div>
+
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <button class="btn" type="submit" id="send">Quero minha vaga</button>
+          <p class="termos">Ao realizar seu cadastro, você concorda com os <a href="https://phdmentory.com.br/termos-de-uso/" target="_blank" rel="noopener">Termos de Uso</a> e a <a href="https://phdmentory.com.br/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+        </form>
+
+        <div class="resposta" id="ok" role="status" aria-live="polite" hidden>
+          <div class="selo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12.5l4.2 4.2L19 7"/></svg></div>
+          <h2>Sua vaga está garantida</h2>
+          <p class="aula">Terça, 22/12, às 19h30</p>
+          <p><strong>Último passo:</strong> entre no Grupo VIP. É por lá que chegam o link da sala, os lembretes e os materiais da aula.</p>
+          <a class="btn" id="vip" href="#" target="_blank" rel="noopener">Entrar no Grupo VIP</a>
+          <p class="copia">Se o botão não abrir, copie e cole no navegador:<br><span id="vipTxt"></span></p>
+        </div>
+
+        <div class="resposta" id="nao" role="status" aria-live="polite" hidden>
+          <div class="selo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div>
+          <h2>Obrigada pelo seu interesse</h2>
+          <p>Esta aula é um conteúdo <strong>exclusivo para médicos</strong>, por isso não conseguimos liberar o acesso para a sua área desta vez.</p>
+          <p>Agradecemos de coração o carinho com o trabalho da Dra. Emanuelle Jamille.</p>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+<footer class="rodape">Mentoria PhD · Dra. Emanuelle Jamille</footer>
+<script>
+{
+/* ===== CONFIGURAÇÃO ===== */
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxnIhFmRnImrkB_6OPk-qiDQRQ2l5CJYzdMBwwrFlBMEUSIaw7jZdxif3pJZ7E835BPag/exec"; // termina em /exec
+const META_PIXEL_ID = "";                               // opcional: ID do Pixel da Meta
+const GRUPO_VIP = "https://chat.whatsapp.com/JRoTgjKJ5CM8hsF42RhTT7?s=sw&p=i&iam=2"; // troque se a turma tiver outro grupo
+/* Para identificar a aula na planilha, use no link: ?aula=nome-da-aula  (ex.: ?aula=plano-tratamento-0112) */
+/* ======================== */
+
+if (META_PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+}
+
+const form = document.getElementById('form');
+const tel = document.getElementById('telefone');
+const prof = document.getElementById('profissao');
+const email = document.getElementById('email');
+const qs = new URLSearchParams(location.search);
+const UTM = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+document.getElementById('vip').href = GRUPO_VIP;
+document.getElementById('vipTxt').textContent = GRUPO_VIP.split('?')[0].replace('https://','');
+
+const isMed = () => prof.value === 'Médico(a)' || prof.value === 'Médico(a) residente';
+
+prof.addEventListener('change', () => {
+  document.getElementById('profNote').classList.toggle('on', !!prof.value && !isMed());
+});
+
+tel.addEventListener('input', () => {
+  let d = tel.value.replace(/\D/g,'').slice(0,11);
+  let o = d;
+  if (d.length > 2) o = '(' + d.slice(0,2) + ') ' + d.slice(2);
+  if (d.length > 7) o = '(' + d.slice(0,2) + ') ' + d.slice(2, d.length-4) + '-' + d.slice(-4);
+  tel.value = o;
+});
+
+const el = f => form.querySelector('[data-f="'+f+'"]');
+function setBad(f){ el(f).classList.add('ruim'); }
+function clearBad(f){ el(f).classList.remove('ruim'); }
+form.addEventListener('input', e => { const w = e.target.closest('[data-f]'); if (w) w.classList.remove('ruim'); });
+
+function validate(){
+  const bad = [];
+  if (document.getElementById('nome').value.trim().split(/\s+/).length < 2) bad.push('nome');
+  if (tel.value.replace(/\D/g,'').length < 10) bad.push('telefone');
+  if (!prof.value) bad.push('profissao');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) bad.push('email');
+  bad.forEach(setBad);
+  if (bad.length) el(bad[0]).scrollIntoView({behavior:'smooth', block:'center'});
+  return !bad.length;
+}
+
+function temperatura(d){
+  const med = d.profissao === 'Médico(a)' || d.profissao === 'Médico(a) residente';
+  if (!med) return 'Fora do perfil';
+  return 'A qualificar';
+}
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (form.website.value) return;
+  if (!validate()) return;
+  const btn = document.getElementById('send');
+  btn.disabled = true; btn.textContent = 'Enviando...';
+  const d = {
+    nome: document.getElementById('nome').value.trim(),
+    telefone: tel.value,
+    profissao: prof.value,
+    email: email.value.trim().toLowerCase(),
+    crm: email.value.trim().toLowerCase(), /* o script atual ainda não grava "email": por enquanto o e-mail cai na coluna CRM */
+    habilidade: '',
+    quando: '',
+    lgpd: 'Aceite dos termos',
+    aula: (qs.get('aula') || 'disparo-emagrecimento-2212').slice(0,80),
+    pagina: location.href.split('?')[0]
+  };
+  d.temperatura = temperatura(d);
+  UTM.forEach(k => d[k] = qs.get(k) || '');
+  try {
+    if (SCRIPT_URL.startsWith('https://')) {
+      await fetch(SCRIPT_URL, { method:'POST', mode:'no-cors', body:new URLSearchParams(d) });
+    } else {
+      console.warn('SCRIPT_URL não configurada: modo de pré-visualização, nada foi gravado.', d);
+    }
+    const medico = d.temperatura !== 'Fora do perfil';
+    if (medico && META_PIXEL_ID && window.fbq) fbq('track', 'Lead', { content_name: 'Masterclass ' + d.aula, lead_temperature: d.temperatura });
+    form.hidden = true; document.getElementById(medico ? 'ok' : 'nao').hidden = false;
+    document.getElementById('vaga').scrollIntoView({behavior:'smooth', block:'start'});
+  } catch (err) {
+    btn.disabled = false; btn.textContent = 'Quero minha vaga';
+    const box = document.createElement('div');
+    box.className = 'falhou';
+    box.textContent = 'Não foi possível enviar agora. Verifique sua conexão e tente de novo.';
+    btn.after(box);
+  }
+});
+}
+</script>
+</body>
+</html>
